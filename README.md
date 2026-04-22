@@ -28,6 +28,12 @@ This project presents an interactive Tableau dashboard analyzing Netflix movies 
 
 ---
 
+## 📷 Dashboard Preview
+
+![Netflix Dashboard](netflix_dashboard.png)
+
+---
+
 ## 🔗 How to Use
 1. Download the `.twbx` file  
 2. Open in Tableau Desktop / Tableau Public  
